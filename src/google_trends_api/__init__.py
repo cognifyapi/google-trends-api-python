@@ -19,4 +19,4 @@ __all__ = [
     "DEFAULT_BASE_URL",
 ]
 
-__version__ = "0.1.3"
+__version__ = "0.1.4"

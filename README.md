@@ -19,7 +19,7 @@ Requires Python 3.10 or newer.
 ## Quickstart
 
 ```python
-from google_trends_api-python import GoogleTrendsAPI
+from google_trends_api import GoogleTrendsAPI
 
 client = GoogleTrendsAPI(api_key="YOUR_COGNIFY_API_KEY")
 result = client.trending_now(country="US")

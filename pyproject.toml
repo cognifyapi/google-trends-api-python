@@ -3,7 +3,7 @@ requires = ["hatchling>=1.18"]
 build-backend = "hatchling.build"
 
 [project]
-name = "google-trends-api"
+name = "google-trends-api-python"
 dynamic = ["version"]
 description = "Python client for the CognifyAPI Google Trends API: trending topics, keyword exploration, comparisons, suggestions and autocomplete as JSON."
 readme = "README.md"
@@ -39,7 +39,7 @@ dependencies = ["requests>=2.28"]
 dev = ["pytest>=7", "build>=1.0", "twine>=5"]
 
 [project.scripts]
-google-trends-api = "google_trends_api.cli:main"
+google-trends-api-python = "google_trends_api.cli:main"
 
 [project.urls]
 Homepage = "https://cognifyapi.com/google-trends"

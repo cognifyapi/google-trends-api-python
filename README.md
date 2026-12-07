@@ -1,5 +1,9 @@
 # google-trends-api by cognifyapi
 
+[![PyPI version](https://img.shields.io/pypi/v/google-trends-api-python.svg)](https://pypi.org/project/google-trends-api-python/)
+[![Python versions](https://img.shields.io/pypi/pyversions/google-trends-api-python.svg)](https://pypi.org/project/google-trends-api-python/)
+[![License: MIT](https://img.shields.io/pypi/l/google-trends-api-python.svg)](https://github.com/cognifyapi/google-trends-api-python/blob/main/LICENSE)
+
 A small Python client for the [CognifyAPI Google Trends API](https://cognifyapi.com/google-trends). Get live trending topics, keyword analysis, side-by-side comparisons, trend suggestions and search autocomplete as structured JSON.
 
 **[Get an API key (free trial)](https://studio.cognifyapi.com/)**

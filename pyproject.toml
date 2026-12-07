@@ -44,8 +44,8 @@ google-trends-api-python = "google_trends_api.cli:main"
 [project.urls]
 Homepage = "https://cognifyapi.com/google-trends"
 Documentation = "https://cognifyapi.com/docs/google-trends-docs"
-Source = "https://github.com/cognifyapi/google-trends-api"
-Issues = "https://github.com/cognifyapi/google-trends-api/issues"
+Source = "https://github.com/cognifyapi/google-trends-api-python"
+Issues = "https://github.com/cognifyapi/google-trends-api-python/issues"
 
 [tool.hatch.version]
 path = "src/google_trends_api/__init__.py"

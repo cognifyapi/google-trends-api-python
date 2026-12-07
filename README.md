@@ -7,7 +7,7 @@ A small Python client for the [CognifyAPI Google Trends API](https://cognifyapi.
 ## Install
 
 ```
-pip install google-trends-api
+pip install google-trends-api-python
 ```
 
 Requires Python 3.10 or newer.
@@ -15,7 +15,7 @@ Requires Python 3.10 or newer.
 ## Quickstart
 
 ```python
-from google_trends_api import GoogleTrendsAPI
+from google_trends_api-python import GoogleTrendsAPI
 
 client = GoogleTrendsAPI(api_key="YOUR_COGNIFY_API_KEY")
 result = client.trending_now(country="US")
@@ -151,7 +151,7 @@ Output is JSON. Pass `--api-key` or set `COGNIFY_API_KEY`.
 ## Development
 
 ```
-git clone https://github.com/cognifyapi/google-trends-api.git
+git clone https://github.com/cognifyapi/google-trends-api-python.git
 cd google-trends-api
 pip install -e ".[dev]"
 pytest
@@ -162,7 +162,7 @@ pytest
 - [API documentation](https://cognifyapi.com/docs/google-trends-docs)
 - [Google Trends API](https://cognifyapi.com/google-trends)
 - [CognifyAPI](https://cognifyapi.com/)
-- [Report an issue](https://github.com/cognifyapi/google-trends-api/issues)
+- [Report an issue](https://github.com/cognifyapi/google-trends-api-python/issues)
 
 ## License
 

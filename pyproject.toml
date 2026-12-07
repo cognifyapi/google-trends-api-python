@@ -47,6 +47,9 @@ Documentation = "https://cognifyapi.com/docs/google-trends-docs"
 Source = "https://github.com/cognifyapi/google-trends-api"
 Issues = "https://github.com/cognifyapi/google-trends-api/issues"
 
+[tool.hatch.version]
+path = "src/google_trends_api/__init__.py"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/google_trends_api"]
 
